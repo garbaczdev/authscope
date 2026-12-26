@@ -42,8 +42,8 @@ Every option can be set as a command-line flag or an environment variable. The f
 
 | Flag | Environment variable | Default | Description |
 |---|---|---|---|
-| `-admin-addr` | `ADMIN_ADDR` | `0.0.0.0:8080` | Address to expose the admin panel on. |
-| `-verify-addr` | `VERIFY_ADDR` | `0.0.0.0:8081` | Address to expose the verify endpoint on. |
+| `-admin-addr` | `ADMIN_ADDR` | `127.0.0.1:8080` | Address to expose the admin panel on. |
+| `-verify-addr` | `VERIFY_ADDR` | `127.0.0.1:8081` | Address to expose the verify endpoint on. |
 | `-data-dir` | `DATA_DIR` | `./data` | Directory authscope stores its data in (created if missing). |
 
 ## Endpoints
